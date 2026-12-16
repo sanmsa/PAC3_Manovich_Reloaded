@@ -16,7 +16,7 @@ En aquest treball vull explorar dos casos actuals d'hibridació dels mitjans dig
 
 L'objectiu és observar com el programari permet combinar diferents mitjans, tecnologies i formes d'interacció, donant lloc a noves experiències que transformen la manera com els utilitzem i ens relacionem amb ells.
 
-A través d'aquests dos exemples, vull analitzar com aquestes combinacions van més enllà de la simple suma de tecnologies i com donen lloc a noves formes d'experimentar els mitjans digitals.
+A través d'aquests dos exemples, vull analitzar com el programari pot connectar mitjans i entorns que habitualment funcionen per separat, transformant no només la manera com els utilitzem, sinó també les experiències que poden generar. Tot i pertànyer a àmbits diferents, tots dos casos permeten observar com aquesta integració dona lloc a noves formes d'interacció i participació.
 
 
 ## 2. Cas 1 · A Quiet Place: The Road Ahead
@@ -40,36 +40,28 @@ El so és, per tant, una part fonamental de l'experiència. No es tracta simplem
 ![Captura de pantalla del videojoc](imatges/quiet-place-gameplay.jpg)
 <sub>Imatge: material promocional i captures de pantalla de *A Quiet Place: The Road Ahead*. Desenvolupament: Stormind Games. Publicació: Saber Interactive (2024). Font: [pàgina oficial del videojoc](https://saber.games/es/blog/2024/10/17/aquietplacelaunch/).</sub>
 
-En molts videojocs, el so serveix per transmetre informació: indica la proximitat d'un enemic, acompanya una acció o contribueix a crear una atmosfera determinada. En aquest cas, però, el so té un paper encara més important. Les criatures reaccionen als sorolls que es produeixen dins del món virtual, de manera que el jugador ha de controlar els seus moviments i utilitzar l'entorn amb molta cura.
+En molts videojocs, el so serveix per transmetre informació, indicar la proximitat d'un enemic o crear una atmosfera determinada. En aquest cas, però, té un paper encara més important: les criatures reaccionen als sorolls que es produeixen dins del món virtual. El jugador ha de controlar els moviments del personatge i aprofitar l'entorn per evitar ser descobert.
 
-Aquesta mecànica ja crea una relació molt estreta entre imatge, so i interacció. El jugador no només observa el que passa a la pantalla, sinó que interpreta els estímuls sonors i adapta el seu comportament a partir d'ells.
+Aquesta mecànica ja estableix una relació molt estreta entre imatge, so i interacció. El jugador no només observa el que passa a la pantalla, sinó que també interpreta els estímuls sonors i adapta el seu comportament a partir d'ells.
 
 ### 2.3. La incorporació del so del món real
 
 ![Funció Microphone Noise Detection](imatges/quiet-place-microphone.jpg)
 <sub>Imatge: material promocional i captures de pantalla de *A Quiet Place: The Road Ahead*. Desenvolupament: Stormind Games. Publicació: Saber Interactive (2024). Font: [pàgina oficial del videojoc](https://saber.games/es/blog/2024/10/17/aquietplacelaunch/).</sub>
 
-La característica més interessant per analitzar aquest cas és la funció *Microphone Noise Detection*, incorporada mitjançant una actualització gratuïta el mateix dia del llançament. Aquesta opció permet activar el micròfon de l'ordinador o dels auriculars perquè el joc pugui captar els sorolls que es produeixen en l'entorn real del jugador.
+La característica més interessant per analitzar aquest cas és la funció Microphone Noise Detection, incorporada mitjançant una actualització gratuïta el mateix dia del llançament. Aquesta opció permet activar un micròfon connectat a l'ordinador o als auriculars perquè el joc capti els sorolls reals de l'entorn del jugador.
 
-Quan la funció està activada, aquests sons es transformen en senyals d'àudio dins del videojoc. Això significa que les criatures poden reaccionar no només als sorolls que genera el personatge virtual, sinó també als que provenen de l'habitació on es troba el jugador. Una conversa, una tos o qualsevol altre soroll poden afectar l'experiència.
-
-És important destacar que aquesta funció és opcional: el videojoc es pot jugar sense activar el micròfon. Tot i això, la possibilitat d'incorporar els sons reals modifica la relació entre el jugador i el món virtual, perquè l'espai físic deixa de ser completament independent del que passa a la pantalla.
+Quan està activada, aquests sons es transformen en àudio dins del videojoc i les criatures poden reaccionar-hi. Això significa que una conversa, una tos o qualsevol altre soroll de l'habitació poden afectar el desenvolupament de la partida. La funció és opcional, però introdueix una connexió directa entre l'espai físic del jugador i el món virtual.
 
 ### 2.4. Anàlisi des de la perspectiva de Manovich
 
-Des de la perspectiva de Lev Manovich, aquest exemple permet observar com el programari pot combinar diferents mitjans i sistemes d'interacció per crear una experiència nova. No estem parlant únicament d'un videojoc que incorpora un micròfon com a accessori, sinó d'una integració entre el sistema audiovisual del joc i la captació de so de l'entorn físic.
+Des de la perspectiva de Lev Manovich, aquest exemple permet entendre la hibridació dels mitjans com una integració de diferents tecnologies que es combinen per crear una experiència nova. El videojoc no es limita a incorporar un micròfon com un accessori més, sinó que integra la captació del so de l'entorn físic dins de la seva pròpia lògica de funcionament.
 
-El micròfon recull informació del món real, el programari la processa i aquesta informació passa a formar part de les regles del món virtual. D'aquesta manera, el so deixa de ser només un element reproduït pel videojoc i es converteix en una entrada que pot modificar el desenvolupament de la partida.
+Aquesta idea es relaciona amb el paper que Manovich atribueix al programari en la transformació dels mitjans. El micròfon capta informació del món real, el programari la processa i la incorpora a les regles del videojoc. Així, un element que habitualment pertany a l'entorn extern del jugador es converteix en una part activa de l'experiència virtual.
 
-Aquesta combinació també transforma la interacció. Normalment, el jugador controla el personatge mitjançant un comandament, un teclat o un ratolí. En aquest cas, però, també ha de tenir en compte el seu propi comportament físic i els sorolls que genera. La frontera entre l'experiència real i la virtual es fa menys clara.
+La combinació també transforma la manera d'interactuar amb el videojoc. Normalment, el jugador controla el personatge mitjançant un comandament, un teclat o un ratolí. En aquest cas, però, també ha de tenir en compte el seu propi comportament físic i els sorolls que genera. El seu entorn real influeix directament en el desenvolupament de la partida.
 
-Per tant, la hibridació no es produeix simplement perquè el videojoc utilitzi diferents formats audiovisuals, sinó perquè integra una tecnologia de captació del món físic dins de la seva pròpia lògica de funcionament.
-
-### 2.5. Reflexió final
-
-Considero que *A Quiet Place: The Road Ahead* és un exemple interessant perquè utilitza una tecnologia relativament habitual, com és el micròfon, d'una manera que transforma la manera de jugar. El que normalment seria un element extern al videojoc passa a tenir conseqüències dins de l'experiència virtual.
-
-El cas també mostra que la hibridació dels mitjans no sempre implica crear una tecnologia completament nova. De vegades, el canvi es produeix quan es connecten tecnologies que ja existeixen i se'ls dona una funció diferent. En aquest exemple, el resultat és una experiència en què el jugador no només ha de controlar el personatge, sinó també el seu propi entorn sonor.
+El més interessant és que no es tracta simplement de sumar una tecnologia nova a un videojoc existent, sinó de modificar la relació entre el jugador, el seu entorn i el món virtual. Aquesta transformació és el que fa que el cas sigui un exemple interessant d'hibridació.
 
 ### Recursos i referències
 
@@ -107,27 +99,17 @@ La música continuava sent el centre de l'esdeveniment, però la manera de prese
 
 ### 3.3. Un espai compartit més enllà de la ubicació física
 
-MetaMirror també planteja una altra qüestió interessant: què significa assistir a un concert quan no tothom és físicament al mateix lloc?
-
-En un concert tradicional, els músics i el públic comparteixen un espai i un moment. En aquest projecte, aquesta relació s'amplia. Una part del públic pot estar a la sala mentre una altra participa des d'un entorn digital. Tot i trobar-se en ubicacions diferents, els assistents formen part d'un mateix esdeveniment.
-
-Aquesta combinació no elimina necessàriament l'experiència presencial, sinó que l'amplia amb noves possibilitats de participació. L'espai virtual es converteix en una extensió del recinte físic i permet explorar altres maneres de relacionar-se amb l'actuació i amb la resta del públic.
+En un concert tradicional, músics i públic comparteixen un mateix espai físic. MetaMirror amplia aquesta relació: una part dels assistents és a la sala i l'altra participa des d'un entorn digital, però tots formen part d'un mateix esdeveniment. L'espai virtual actua així com una extensió del recinte físic i obre noves formes de participació.
 
 ### 3.4. Anàlisi des de la perspectiva de Manovich
 
-Des de la perspectiva de Manovich, MetaMirror és un exemple d'hibridació perquè diferents mitjans i tecnologies no funcionen de manera aïllada, sinó que s'integren per generar una experiència conjunta. La música en directe, la captura de moviment i expressions facials, les representacions digitals, les projeccions i els entorns virtuals es combinen mitjançant el programari.
+Des de la perspectiva de Lev Manovich, MetaMirror és un exemple d'hibridació perquè combina diferents mitjans i tecnologies que s'integren per construir una experiència conjunta. La música en directe, la captura del moviment i de les expressions facials, les representacions digitals i els entorns virtuals no funcionen com a elements independents, sinó que es relacionen mitjançant el programari.
 
-El resultat no és simplement un concert retransmès per internet. En una retransmissió convencional, el públic remot acostuma a observar una representació audiovisual de l'esdeveniment. A MetaMirror, en canvi, l'espai virtual forma part de la pròpia proposta artística i ofereix una altra manera d'estar present en el concert.
+Aquesta integració va més enllà de combinar diferents formats audiovisuals. Les característiques de l'actuació presencial es traslladen a un entorn digital i es transformen en una nova forma de representació. Per exemple, la presència de l'artista no es limita a mostrar una gravació del concert, sinó que pot convertir-se en una representació digital que forma part de l'espai virtual.
 
-El programari actua com a element d'unió entre aquests diferents components. Permet capturar informació de l'actuació física, transformar-la en representacions digitals i connectar-la amb un espai virtual compartit. Així, les tecnologies no es limiten a reproduir els mitjans tradicionals, sinó que modifiquen la manera com aquests es relacionen.
+Això es pot relacionar amb la visió de Manovich sobre el programari com a element que transforma els mitjans tradicionals. En aquest cas, el concert, que habitualment depèn de compartir un mateix espai físic, es combina amb recursos digitals que amplien les possibilitats de representació i participació. El resultat no és simplement una retransmissió per internet, sinó una experiència que modifica la manera de viure i compartir la música en directe.
 
-Aquest cas també permet reflexionar sobre com els mitjans digitals transformen conceptes que semblaven molt vinculats a un espai físic, com ara assistir a un concert o compartir una experiència cultural amb altres persones.
-
-### 3.5. Reflexió final
-
-El que trobo més interessant de MetaMirror és que no intenta substituir el concert presencial, sinó experimentar amb una altra manera de viure'l. La proposta combina la interpretació musical en directe amb recursos digitals que amplien l'espai i les formes de participació.
-
-Aquest projecte mostra que la hibridació pot anar més enllà de combinar imatges, sons o vídeos. També pot transformar l'espai on es produeix una experiència i la relació entre les persones que hi participen. En aquest sentit, MetaMirror és un exemple de com el programari pot connectar realitats físiques i virtuals per crear noves formes de comunicació i expressió cultural.
+MetaMirror mostra així com la hibridació pot transformar no només els mitjans que intervenen en una experiència, sinó també l'espai i la manera com les persones hi participen.
 
 ### Recursos i referències
 
