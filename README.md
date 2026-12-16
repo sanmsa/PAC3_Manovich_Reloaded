@@ -136,17 +136,41 @@ Aquest projecte mostra que la hibridació pot anar més enllà de combinar imatg
 
 ---
 
-## 4. Reflexió final
+## 4. Referències
 
-[Reflexió comparativa sobre els dos casos i la hibridació dels mitjans.]
+### 4.1. Bibliografia
 
-## 5. Referències
+- Manovich, L. (2013). *El software toma el mando*. Editorial UOC. ISBN: 978-84-9029-863-3.
 
-[Bibliografia i fonts consultades.]
+### 4.2. Fonts d'informació
 
-## 6. Declaració d'ús de la intel·ligència artificial
+**Cas 1. A Quiet Place: The Road Ahead**
 
-[Explicació de les eines d'intel·ligència artificial utilitzades durant el desenvolupament del treball.]
+- Saber Interactive. (17 d'octubre de 2024). *A Quiet Place: The Road Ahead Out Now on PC, PlayStation 5 & Xbox Series X|S*. [https://saber.games/blog/2024/10/17/aquietplacelaunch/](https://saber.games/blog/2024/10/17/aquietplacelaunch/)
+- Stormind Games. (9 d'octubre de 2024). *Experience Terror Like Never Before with A Quiet Place: The Road Ahead's "Microphone Noise Detection" Feature*. [https://stormindgames.com/aqp-microphone-noise-detection-feature/](https://stormindgames.com/aqp-microphone-noise-detection-feature/)
+
+**Cas 2. MetaMirror**
+
+- MunchingSquare. (s. d.). *MetaMirror: Hybrid physical and virtual live music event*. [https://munchingsquare.com/project/metamirror/](https://munchingsquare.com/project/metamirror/)
+- StoryFutures Academy. (s. d.). *MetaMirror R&D Case Study: Experiments in real-time hybrid performance*. [Informe en PDF](https://www.storyfutures.com/uploads/images/resources/MetaMirror-case-study-report-web-version.pdf)
+
+### 4.3. Recursos visuals
+
+Les imatges utilitzades en aquest treball s'inclouen amb finalitats il·lustratives i de contextualització dels casos analitzats.
+
+- *A Quiet Place: The Road Ahead*: material promocional i captures del videojoc, desenvolupat per Stormind Games i publicat per Saber Interactive.
+- *MetaMirror*: material visual relacionat amb el projecte, documentat per MunchingSquare i StoryFutures Academy.
+
+Les fonts i les condicions de reutilització de les imatges s'han de consultar en els seus llocs d'origen.
+
+---
+## 5. Declaració d'ús de la intel·ligència artificial
+
+Durant l'elaboració d'aquest treball s'han utilitzat eines d'intel·ligència artificial generativa, concretament ChatGPT, com a suport en diferents fases del procés.
+
+La seva utilització ha servit per explorar idees inicials, organitzar l'estructura del treball, revisar i millorar la redacció, resoldre dubtes relacionats amb Markdown i GitHub i facilitar la cerca de recursos i documentació.
+
+L'autora ha participat en la selecció dels casos, la presa de decisions i la revisió dels continguts, assumint la responsabilitat del resultat final. També ha utilitzat aquest procés com una oportunitat d'aprenentatge per familiaritzar-se amb noves eines i formes de publicació digital.
 
 ## 7. Changelog
 
