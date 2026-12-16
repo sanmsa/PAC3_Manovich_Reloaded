@@ -172,6 +172,14 @@ La seva utilització ha servit per explorar idees inicials, organitzar l'estruct
 
 L'autora ha participat en la selecció dels casos, la presa de decisions i la revisió dels continguts, assumint la responsabilitat del resultat final. També ha utilitzat aquest procés com una oportunitat d'aprenentatge per familiaritzar-se amb noves eines i formes de publicació digital.
 
-## 7. Changelog
+---
+## 6. Changelog
 
-- **16/12/2026:** Creació del repositori i estructura inicial del README.
+### 10/12/2026 · Versió inicial del projecte en document word
+
+### 16/12/2026 · Creació i adaptació del projecte
+- Creació de l'estructura inicial del README.
+- Selecció dels dos casos d'hibridació: *A Quiet Place: The Road Ahead* i *MetaMirror*.
+- Incorporació de les anàlisis i reflexions dels dos casos.
+- Afegiment de recursos visuals i referències bibliogràfiques.
+- Incorporació de la declaració d'ús de la intel·ligència artificial.
