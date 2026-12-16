@@ -5,7 +5,8 @@
 **Autora:** Sandra Marcuello Otal
 **Assignatura:** Cultura Digital · UOC  
 **Data:** Desembre de 2026
-**Llicència:** 
+**Llicència:** [Creative Commons Reconeixement-CompartirIgual 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)
+
 
 ---
 
