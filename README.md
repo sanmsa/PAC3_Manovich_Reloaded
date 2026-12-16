@@ -80,13 +80,58 @@ El cas també mostra que la hibridació dels mitjans no sempre implica crear una
 
 ## 3. Cas 2 · MetaMirror
 
-### Un concert entre dos mons: la música en directe i els espais virtuals
+### Un concert entre dos mons: la hibridació de la música en directe i els espais virtuals
 
-[Assaig d'aproximadament 500 paraules.]
+![MetaMirror - concert presencial i representació digital](imatges/metamirror-portada.jpg)
 
-### Recursos
+### 3.1. Contextualització
 
-- [Enllaços i materials audiovisuals]
+MetaMirror és un projecte experimental de música en directe desenvolupat en el marc d'una iniciativa de recerca de StoryFutures Academy. La proposta consistia a celebrar una mateixa actuació musical en dos espais connectats: una sala física de Londres, l'IKLECTIK, i un espai virtual al qual el públic podia accedir de manera remota.
+
+Aquesta experiència permetia que els assistents participessin en el concert presencialment o bé des de casa, mitjançant un ordinador, un dispositiu mòbil o unes ulleres de realitat virtual. D'aquesta manera, el projecte explorava noves formes de compartir una actuació musical sense que tots els participants haguessin de trobar-se en un mateix espai físic.
+
+![Espai virtual de MetaMirror](imatges/metamirror-espai-virtual.jpg)
+
+### 3.2. La combinació de l'actuació física i la representació digital
+
+Un dels aspectes més destacats de MetaMirror és la manera com combina la presència real dels artistes amb la seva representació digital. El projecte investigava la captació de les expressions facials dels intèrprets i la seva incorporació a representacions digitals dins de l'espai virtual.
+
+Això permetia que l'actuació no es limités a transmetre una imatge de vídeo del concert. La presència de l'artista es podia transformar i representar mitjançant un avatar o una imatge digital projectada, que formava part de l'experiència visual del públic.
+
+![Artista i representació digital durant l'actuació](imatges/metamirror-artista-avatar.jpg)
+
+La música continuava sent el centre de l'esdeveniment, però la manera de presentar-la i compartir-la es transformava. La interpretació musical, la captura del moviment i les expressions, les projeccions i l'entorn virtual treballaven conjuntament per construir una experiència que combinava elements de diferents mitjans.
+
+### 3.3. Un espai compartit més enllà de la ubicació física
+
+MetaMirror també planteja una altra qüestió interessant: què significa assistir a un concert quan no tothom és físicament al mateix lloc?
+
+En un concert tradicional, els músics i el públic comparteixen un espai i un moment. En aquest projecte, aquesta relació s'amplia. Una part del públic pot estar a la sala mentre una altra participa des d'un entorn digital. Tot i trobar-se en ubicacions diferents, els assistents formen part d'un mateix esdeveniment.
+
+Aquesta combinació no elimina necessàriament l'experiència presencial, sinó que l'amplia amb noves possibilitats de participació. L'espai virtual es converteix en una extensió del recinte físic i permet explorar altres maneres de relacionar-se amb l'actuació i amb la resta del públic.
+
+### 3.4. Anàlisi des de la perspectiva de Manovich
+
+Des de la perspectiva de Manovich, MetaMirror és un exemple d'hibridació perquè diferents mitjans i tecnologies no funcionen de manera aïllada, sinó que s'integren per generar una experiència conjunta. La música en directe, la captura de moviment i expressions facials, les representacions digitals, les projeccions i els entorns virtuals es combinen mitjançant el programari.
+
+El resultat no és simplement un concert retransmès per internet. En una retransmissió convencional, el públic remot acostuma a observar una representació audiovisual de l'esdeveniment. A MetaMirror, en canvi, l'espai virtual forma part de la pròpia proposta artística i ofereix una altra manera d'estar present en el concert.
+
+El programari actua com a element d'unió entre aquests diferents components. Permet capturar informació de l'actuació física, transformar-la en representacions digitals i connectar-la amb un espai virtual compartit. Així, les tecnologies no es limiten a reproduir els mitjans tradicionals, sinó que modifiquen la manera com aquests es relacionen.
+
+Aquest cas també permet reflexionar sobre com els mitjans digitals transformen conceptes que semblaven molt vinculats a un espai físic, com ara assistir a un concert o compartir una experiència cultural amb altres persones.
+
+### 3.5. Reflexió final
+
+El que trobo més interessant de MetaMirror és que no intenta substituir el concert presencial, sinó experimentar amb una altra manera de viure'l. La proposta combina la interpretació musical en directe amb recursos digitals que amplien l'espai i les formes de participació.
+
+Aquest projecte mostra que la hibridació pot anar més enllà de combinar imatges, sons o vídeos. També pot transformar l'espai on es produeix una experiència i la relació entre les persones que hi participen. En aquest sentit, MetaMirror és un exemple de com el programari pot connectar realitats físiques i virtuals per crear noves formes de comunicació i expressió cultural.
+
+### Recursos i referències
+
+- [MunchingSquare – MetaMirror](https://www.munchingsquare.com/project/metamirror/)
+- [StoryFutures – MetaMirror R&D Case Study](https://www.storyfutures.com/uploads/images/resources/MetaMirror-case-study-report-web-version.pdf)
+
+---
 
 ## 4. Reflexió final
 
