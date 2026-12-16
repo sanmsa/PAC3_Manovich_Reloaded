@@ -25,6 +25,8 @@ A través d'aquests dos exemples, vull analitzar com aquestes combinacions van m
 
 ![A Quiet Place: The Road Ahead](imatges/quiet-place-portada.jpg)
 
+<sub>Imatge: [autoria]. Font: [web d'origen](URL).</sub>
+
 ### 2.1. Contextualització
 
 *A Quiet Place: The Road Ahead* és un videojoc de terror i supervivència desenvolupat per Stormind Games i publicat per Saber Interactive l'any 2024. Està inspirat en l'univers cinematogràfic de *A Quiet Place*, on unes criatures depreden qualsevol ésser viu que faci soroll.
@@ -36,6 +38,7 @@ El so és, per tant, una part fonamental de l'experiència. No es tracta simplem
 ### 2.2. El so com a mecànica de joc
 
 ![Captura de pantalla del videojoc](imatges/quiet-place-gameplay.jpg)
+<sub>Captura de pantalla: [autoria o desenvolupador]. Font: [web d'origen](URL).</sub>
 
 En molts videojocs, el so serveix per transmetre informació: indica la proximitat d'un enemic, acompanya una acció o contribueix a crear una atmosfera determinada. En aquest cas, però, el so té un paper encara més important. Les criatures reaccionen als sorolls que es produeixen dins del món virtual, de manera que el jugador ha de controlar els seus moviments i utilitzar l'entorn amb molta cura.
 
@@ -44,6 +47,7 @@ Aquesta mecànica ja crea una relació molt estreta entre imatge, so i interacci
 ### 2.3. La incorporació del so del món real
 
 ![Funció Microphone Noise Detection](imatges/quiet-place-microphone.jpg)
+<sub>Imatge: [autoria]. Font: [web d'origen](URL).</sub>
 
 La característica més interessant per analitzar aquest cas és la funció *Microphone Noise Detection*, incorporada mitjançant una actualització gratuïta el mateix dia del llançament. Aquesta opció permet activar el micròfon de l'ordinador o dels auriculars perquè el joc pugui captar els sorolls que es produeixen en l'entorn real del jugador.
 
