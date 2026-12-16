@@ -25,7 +25,7 @@ A través d'aquests dos exemples, vull analitzar com aquestes combinacions van m
 
 ![A Quiet Place: The Road Ahead](imatges/quiet-place-portada.jpg)
 
-<sub>Imatge: [autoria]. Font: [web d'origen](URL).</sub>
+<sub>Imatge: material promocional i captures de pantalla de *A Quiet Place: The Road Ahead*. Desenvolupament: Stormind Games. Publicació: Saber Interactive (2024). Font: [pàgina oficial del videojoc](https://saber.games/es/blog/2024/10/17/aquietplacelaunch/).</sub>
 
 ### 2.1. Contextualització
 
@@ -38,7 +38,7 @@ El so és, per tant, una part fonamental de l'experiència. No es tracta simplem
 ### 2.2. El so com a mecànica de joc
 
 ![Captura de pantalla del videojoc](imatges/quiet-place-gameplay.jpg)
-<sub>Captura de pantalla: [autoria o desenvolupador]. Font: [web d'origen](URL).</sub>
+<sub>Imatge: material promocional i captures de pantalla de *A Quiet Place: The Road Ahead*. Desenvolupament: Stormind Games. Publicació: Saber Interactive (2024). Font: [pàgina oficial del videojoc](https://saber.games/es/blog/2024/10/17/aquietplacelaunch/).</sub>
 
 En molts videojocs, el so serveix per transmetre informació: indica la proximitat d'un enemic, acompanya una acció o contribueix a crear una atmosfera determinada. En aquest cas, però, el so té un paper encara més important. Les criatures reaccionen als sorolls que es produeixen dins del món virtual, de manera que el jugador ha de controlar els seus moviments i utilitzar l'entorn amb molta cura.
 
@@ -47,7 +47,7 @@ Aquesta mecànica ja crea una relació molt estreta entre imatge, so i interacci
 ### 2.3. La incorporació del so del món real
 
 ![Funció Microphone Noise Detection](imatges/quiet-place-microphone.jpg)
-<sub>Imatge: [autoria]. Font: [web d'origen](URL).</sub>
+<sub>Imatge: material promocional i captures de pantalla de *A Quiet Place: The Road Ahead*. Desenvolupament: Stormind Games. Publicació: Saber Interactive (2024). Font: [pàgina oficial del videojoc](https://saber.games/es/blog/2024/10/17/aquietplacelaunch/).</sub>
 
 La característica més interessant per analitzar aquest cas és la funció *Microphone Noise Detection*, incorporada mitjançant una actualització gratuïta el mateix dia del llançament. Aquesta opció permet activar el micròfon de l'ordinador o dels auriculars perquè el joc pugui captar els sorolls que es produeixen en l'entorn real del jugador.
 
@@ -83,6 +83,7 @@ El cas també mostra que la hibridació dels mitjans no sempre implica crear una
 ### Un concert entre dos mons: la hibridació de la música en directe i els espais virtuals
 
 ![MetaMirror - concert presencial i representació digital](imatges/metamirror-portada.jpg)
+<sub>Imatge relacionada amb el projecte MetaMirror. Font: [MunchingSquare](https://munchingsquare.com/project/metamirror/) i [informe de StoryFutures](https://www.storyfutures.com/uploads/images/resources/MetaMirror-case-study-report-web-version.pdf).</sub>
 
 ### 3.1. Contextualització
 
@@ -91,6 +92,7 @@ MetaMirror és un projecte experimental de música en directe desenvolupat en el
 Aquesta experiència permetia que els assistents participessin en el concert presencialment o bé des de casa, mitjançant un ordinador, un dispositiu mòbil o unes ulleres de realitat virtual. D'aquesta manera, el projecte explorava noves formes de compartir una actuació musical sense que tots els participants haguessin de trobar-se en un mateix espai físic.
 
 ![Espai virtual de MetaMirror](imatges/metamirror-espai-virtual.jpg)
+<sub>Imatge relacionada amb el projecte MetaMirror. Font: [MunchingSquare](https://munchingsquare.com/project/metamirror/) i [informe de StoryFutures](https://www.storyfutures.com/uploads/images/resources/MetaMirror-case-study-report-web-version.pdf).</sub>
 
 ### 3.2. La combinació de l'actuació física i la representació digital
 
@@ -99,6 +101,7 @@ Un dels aspectes més destacats de MetaMirror és la manera com combina la pres�
 Això permetia que l'actuació no es limités a transmetre una imatge de vídeo del concert. La presència de l'artista es podia transformar i representar mitjançant un avatar o una imatge digital projectada, que formava part de l'experiència visual del públic.
 
 ![Artista i representació digital durant l'actuació](imatges/metamirror-artista-avatar.jpg)
+<sub>Imatge relacionada amb el projecte MetaMirror. Font: [MunchingSquare](https://munchingsquare.com/project/metamirror/) i [informe de StoryFutures](https://www.storyfutures.com/uploads/images/resources/MetaMirror-case-study-report-web-version.pdf).</sub>
 
 La música continuava sent el centre de l'esdeveniment, però la manera de presentar-la i compartir-la es transformava. La interpretació musical, la captura del moviment i les expressions, les projeccions i l'entorn virtual treballaven conjuntament per construir una experiència que combinava elements de diferents mitjans.
 
